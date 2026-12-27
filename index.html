@@ -104,7 +104,8 @@
     const baseUrl = "https://petfinder.my";
     const sponsorLink = baseUrl + "?pet_id=" + p.pet_id + "&amount=" + p.weekly_cost_usd;
 
-    document.getElementById('qrcode-img').src = "https://qrserver.com" + encodeURIComponent(sponsorLink);
+    const qrApi = "https://qrserver.com";
+    document.getElementById('qrcode-img').src = qrApi + "?size=170x170&data=" + encodeURIComponent(sponsorLink);    
     document.getElementById('qr-url-label').innerText = sponsorLink;
     panel.style.display = 'block';
   }
